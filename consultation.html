@@ -11,14 +11,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Start a project with MK Interior Design Studio — begin with a complimentary introductory consultation.">
-<title>Start a Project — MK Interior Design Studio</title>
+<title>Contact Us — MK Interior Design Studio</title>
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://mkinteriordesignstudio.com/consultation.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MK Interior Design Studio">
-<meta property="og:title" content="Start a Project — MK Interior Design Studio">
+<meta property="og:title" content="Contact Us — MK Interior Design Studio">
 <meta property="og:description" content="Start a project with MK Interior Design Studio — begin with a complimentary introductory consultation.">
 <meta property="og:url" content="https://mkinteriordesignstudio.com/consultation.html">
 <meta property="og:image" content="https://mkinteriordesignstudio.com/portfolio/crystal-rain-bath/crystal-rain-bath-01.jpg">
@@ -515,6 +515,24 @@
   nav ul.main-nav li a{ display:inline-block; padding-bottom:6px; }
   @media (min-width:1101px){ nav ul.main-nav{ display:flex; } nav .nav-toggle{ display:none; } }
   @media (max-width:1100px){ nav ul.main-nav{ display:none; } nav .nav-toggle{ display:flex; } .more-menu{ display:none; } }
+
+  /* ===== Contact buttons (social + WhatsApp) ===== */
+  .reach{ background:var(--ink); padding:70px 48px 10px; }
+  .reach-inner{ max-width:1100px; margin:0 auto; }
+  .reach h2{ font-family:'Cormorant Garamond', serif; font-weight:300; font-size:34px; color:#EFEBE4; margin-bottom:10px; }
+  .reach .reach-sub{ color:rgba(239,235,228,0.65); font-size:14px; margin-bottom:30px; }
+  .reach-grid{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+  .reach-btn{ display:flex; align-items:center; gap:16px; padding:22px 24px; border:1px solid var(--gold); color:#EFEBE4; text-decoration:none; transition:background .25s, color .25s; }
+  .reach-btn svg{ width:34px; height:34px; fill:currentColor; flex:0 0 34px; }
+  .reach-btn span{ display:flex; flex-direction:column; font-size:16px; letter-spacing:0.04em; }
+  .reach-btn small{ overflow-wrap:anywhere; font-size:12px; color:rgba(239,235,228,0.6); letter-spacing:0.02em; margin-top:3px; }
+  .reach-btn:hover{ background:var(--gold); color:#15161B; }
+  .reach-btn:hover small{ color:#15161B; }
+  .reach-line{ margin-top:26px; color:rgba(239,235,228,0.75); font-size:15px; }
+  .reach-line a{ color:var(--gold); text-decoration:none; }
+  @media (max-width:900px){ .reach{ padding:50px 24px 10px; } .reach-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:600px){ .reach-grid{ grid-template-columns:1fr; } .reach-line a{ overflow-wrap:anywhere; } }
+  @media (max-width:480px){ .reach-btn{ padding:18px 16px; gap:12px; } .reach-btn svg{ width:28px; height:28px; flex-basis:28px; } .reach-btn span{ font-size:14px; } }
 </style>
 </head>
 <body>
@@ -527,7 +545,7 @@
     <li><a href="portfolio.html">Portfolio</a></li>
     <li><a href="site.html">On Site</a></li>
     <li><button type="button" class="more-btn" id="moreBtn" aria-haspopup="true" aria-expanded="false" aria-controls="moreMenu">More <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button></li>
-    <li><a href="consultation.html" class="nav-cta active">Start a Project</a></li>
+    <li><a href="consultation.html" class="nav-cta active">Contact Us</a></li>
   </ul>
   <div class="nav-toggle" id="navToggle">
     <span></span><span></span><span></span>
@@ -537,7 +555,6 @@
   <a href="about.html" role="menuitem">About</a>
   <a href="workshop.html" role="menuitem">Workshop</a>
   <a href="services.html" role="menuitem">Services</a>
-  <a href="contact.html" role="menuitem">Contact</a>
   <a href="terms.html" role="menuitem">Terms</a>
 </div>
 
@@ -549,18 +566,32 @@
   <a href="about.html">About</a>
   <a href="workshop.html">Workshop</a>
   <a href="services.html">Services</a>
-  <a href="contact.html">Contact</a>
   <a href="terms.html">Terms</a>
-  <a href="consultation.html">Start a Project</a>
+  <a href="consultation.html">Contact Us</a>
 </div>
 
 <div class="page-hero">
-  <span class="hero-eyebrow">Start a Project</span>
+  <span class="hero-eyebrow">Contact Us</span>
   <h1>Let's talk about your space.</h1>
   <p>For builders, developers and brands. Tell us about the project and the stages you need, and the studio will follow up within 1–2 business days to arrange a call.</p>
 </div>
 
-<section class="contact" style="padding-top:100px;">
+
+<section class="reach" aria-label="Contact MK Interior Design Studio">
+  <div class="reach-inner">
+    <h2>Message us directly</h2>
+    <p class="reach-sub">The fastest way to reach the studio. Open 9 AM–5 PM, 7 days.</p>
+    <div class="reach-grid">
+      <a class="reach-btn" href="https://wa.me/15484680887" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.84 9.84 0 0 0 12.04 2zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span>WhatsApp<small>548-468-0887</small></span></a>
+      <a class="reach-btn" href="https://www.instagram.com/mk.interior.design.studio/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.25.07 1.63.07 4.81s-.01 3.56-.07 4.81c-.15 3.23-1.66 4.77-4.92 4.92-1.25.06-1.63.07-4.85.07s-3.6-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.25-.07-1.62-.07-4.81s.01-3.56.07-4.81c.15-3.23 1.67-4.77 4.92-4.92C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.14 0-3.5.01-4.73.07-2.27.1-3.34 1.19-3.44 3.44C3.77 8.74 3.76 9.1 3.76 12s.01 3.26.07 4.49c.1 2.25 1.16 3.34 3.44 3.44 1.23.06 1.59.07 4.73.07s3.5-.01 4.73-.07c2.27-.1 3.34-1.18 3.44-3.44.06-1.23.07-1.59.07-4.49s-.01-3.26-.07-4.49c-.1-2.25-1.17-3.34-3.44-3.44C15.5 4.01 15.14 4 12 4zm0 3.85a4.15 4.15 0 1 1 0 8.3 4.15 4.15 0 0 1 0-8.3zm0 1.8a2.35 2.35 0 1 0 0 4.7 2.35 2.35 0 0 0 0-4.7zm4.3-2.15a.97.97 0 1 1 0 1.94.97.97 0 0 1 0-1.94z"/></svg><span>Instagram<small>@mk.interior.design.studio</small></span></a>
+      <a class="reach-btn" href="https://www.facebook.com/mk.interior.design.studio/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg><span>Facebook<small>mk.interior.design.studio</small></span></a>
+      <a class="reach-btn" href="https://www.linkedin.com/company/mk-interior-design-studio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.25H3V9.75zm6.5 0h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-5.05c0-1.2-.02-2.75-1.68-2.75-1.68 0-1.94 1.31-1.94 2.66V21h-4V9.75z"/></svg><span>LinkedIn<small>MK Interior Design Studio</small></span></a>
+    </div>
+    <p class="reach-line">Call <a href="tel:+15484680887">548-468-0887</a> · Email <a href="mailto:info@mkinteriordesignstudio.com">info@mkinteriordesignstudio.com</a></p>
+  </div>
+</section>
+
+<section class="contact" style="padding-top:70px;">
   <div class="consult-grid">
     <div class="consult-info" data-reveal>
       <h2>What to expect</h2>
@@ -735,7 +766,7 @@
     <div class="footer-col">
       <h4>Get in Touch</h4>
       <ul>
-        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="consultation.html">Contact Us</a></li>
         <li><a href="consultation.html">Start a Project</a></li>
         <li><a href="mailto:info@mkinteriordesignstudio.com">info@mkinteriordesignstudio.com</a></li>
       </ul>
@@ -775,9 +806,7 @@
         body: new URLSearchParams(data).toString()
       }).then(() => {
         form.reset();
-        form.style.display = 'none';
-        status.textContent = "Thanks — your request is on its way. We'll follow up within 1–2 business days.";
-        status.style.display = 'block';
+        window.location.href = 'thank-you.html?form=consultation';
       }).catch(() => {
         status.textContent = "Something went wrong sending that. Please email info@mkinteriordesignstudio.com directly.";
         status.style.display = 'block';

@@ -523,7 +523,7 @@
     <li><a href="portfolio.html">Portfolio</a></li>
     <li><a href="site.html">On Site</a></li>
     <li><button type="button" class="more-btn active" id="moreBtn" aria-haspopup="true" aria-expanded="false" aria-controls="moreMenu">More <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button></li>
-    <li><a href="consultation.html" class="nav-cta">Start a Project</a></li>
+    <li><a href="consultation.html" class="nav-cta">Contact Us</a></li>
   </ul>
   <div class="nav-toggle" id="navToggle">
     <span></span><span></span><span></span>
@@ -533,7 +533,6 @@
   <a href="about.html" role="menuitem">About</a>
   <a href="workshop.html" role="menuitem">Workshop</a>
   <a href="services.html" role="menuitem">Services</a>
-  <a href="contact.html" role="menuitem" class="active">Contact</a>
   <a href="terms.html" role="menuitem">Terms</a>
 </div>
 
@@ -545,9 +544,8 @@
   <a href="about.html">About</a>
   <a href="workshop.html">Workshop</a>
   <a href="services.html">Services</a>
-  <a href="contact.html">Contact</a>
   <a href="terms.html">Terms</a>
-  <a href="consultation.html">Start a Project</a>
+  <a href="consultation.html">Contact Us</a>
 </div>
 
 <div class="page-hero">
@@ -624,7 +622,7 @@
     <div class="footer-col">
       <h4>Get in Touch</h4>
       <ul>
-        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="consultation.html">Contact Us</a></li>
         <li><a href="consultation.html">Start a Project</a></li>
         <li><a href="mailto:info@mkinteriordesignstudio.com">info@mkinteriordesignstudio.com</a></li>
       </ul>
@@ -663,9 +661,7 @@
         body: new URLSearchParams(data).toString()
       }).then(() => {
         form.reset();
-        form.style.display = 'none';
-        status.textContent = "Thanks — your message is on its way. We'll be in touch soon.";
-        status.style.display = 'block';
+        window.location.href = 'thank-you.html?form=contact';
       }).catch(() => {
         status.textContent = "Something went wrong sending that. Please email info@mkinteriordesignstudio.com directly.";
         status.style.display = 'block';
