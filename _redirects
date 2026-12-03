@@ -1,0 +1,54 @@
+# Send clean URLs (e.g. /about) to the .html page so Google sees one version of each page
+# (the .html address is the canonical one in every page's <link rel="canonical">)
+/about    /about.html    301!
+/basement-design-london-ontario    /basement-design-london-ontario.html    301!
+/bathroom-design-london-ontario    /bathroom-design-london-ontario.html    301!
+/card    /card.html    301!
+/consultation    /consultation.html    301!
+/contact    /contact.html    301!
+/home-renovation-design-london-ontario    /home-renovation-design-london-ontario.html    301!
+/interior-design-london-ontario    /interior-design-london-ontario.html    301!
+/kitchen-design-gta    /kitchen-design-gta.html    301!
+/mahmoud-portfolio    /mahmoud-portfolio.html    301!
+/portfolio    /portfolio.html    301!
+/privacy    /privacy.html    301!
+/private    /private.html    301!
+/process    /process.html    301!
+/project-al-quti-group-corridor    /project-al-quti-group-corridor.html    301!
+/project-bohra-residence-kitchen    /project-bohra-residence-kitchen.html    301!
+/project-classic-to-smart-bedroom    /project-classic-to-smart-bedroom.html    301!
+/project-cliffside-italian-restaurant-concept    /project-cliffside-italian-restaurant-concept.html    301!
+/project-desert-modern-residence    /project-desert-modern-residence.html    301!
+/project-efreez-beauty-salon-i    /project-efreez-beauty-salon-i.html    301!
+/project-efreez-beauty-salon-ii    /project-efreez-beauty-salon-ii.html    301!
+/project-elixir-artistic-perfumery    /project-elixir-artistic-perfumery.html    301!
+/project-flo-boutique    /project-flo-boutique.html    301!
+/project-halah-chocolate-cafe    /project-halah-chocolate-cafe.html    301!
+/project-house-exterior-design    /project-house-exterior-design.html    301!
+/project-la-douce-beauty-center    /project-la-douce-beauty-center.html    301!
+/project-lakehouse-retreat    /project-lakehouse-retreat.html    301!
+/project-lakeside-residence-great-room    /project-lakeside-residence-great-room.html    301!
+/project-niagara-falls-hotel-resort-concept    /project-niagara-falls-hotel-resort-concept.html    301!
+/project-orla-salon    /project-orla-salon.html    301!
+/project-private-dressing-room    /project-private-dressing-room.html    301!
+/project-pulmicort-exhibition-stand    /project-pulmicort-exhibition-stand.html    301!
+/project-stone-timber-residence-exterior    /project-stone-timber-residence-exterior.html    301!
+/project-thai-gate-restaurant    /project-thai-gate-restaurant.html    301!
+/project-the-cedar-house    /project-the-cedar-house.html    301!
+/project-the-crystal-rain-bath    /project-the-crystal-rain-bath.html    301!
+/project-the-gable-house    /project-the-gable-house.html    301!
+/project-the-london-cottage-exterior    /project-the-london-cottage-exterior.html    301!
+/project-the-london-cottage-interior    /project-the-london-cottage-interior.html    301!
+/project-the-travertine-kitchen    /project-the-travertine-kitchen.html    301!
+/project-things-cafe    /project-things-cafe.html    301!
+/project-walnut-lakeview-residence-open-living    /project-walnut-lakeview-residence-open-living.html    301!
+/project-waterfront-residence-great-room    /project-waterfront-residence-great-room.html    301!
+/project-white-orchid    /project-white-orchid.html    301!
+/services    /services.html    301!
+/site    /site.html    301!
+/terms    /terms.html    301!
+/thank-you    /thank-you.html    301!
+/workshop    /workshop.html    301!
+
+# Broken /null requests go to the home page
+/null    /    301
