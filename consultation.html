@@ -573,7 +573,7 @@
 <div class="page-hero">
   <span class="hero-eyebrow">Contact Us</span>
   <h1>Let's talk about your space.</h1>
-  <p>For builders, developers and brands. Tell us about the project and the stages you need, and the studio will follow up within 1–2 business days to arrange a call.</p>
+  <p>Homeowners, builders and businesses: send us a quick message and we'll get back to you within 1–2 business days to book your free consultation.</p>
 </div>
 
 
@@ -625,110 +625,40 @@
     <form id="consultForm" name="consultation" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-reveal>
       <input type="hidden" name="form-name" value="consultation">
       <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
+      <div class="field">
+        <label>Name</label>
+        <input type="text" name="name" placeholder="Your name" required>
+      </div>
       <div class="field-row">
-        <div class="field">
-          <label>Name</label>
-          <input type="text" name="name" placeholder="Your name" required>
-        </div>
         <div class="field">
           <label>Phone</label>
-          <input type="tel" name="phone" placeholder="+1 (___) ___-____" required>
+          <input type="tel" name="phone" placeholder="548-000-0000" required>
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="you@email.com" required>
         </div>
       </div>
       <div class="field">
-        <label>Email</label>
-        <input type="email" name="email" placeholder="you@email.com" required>
-      </div>
-      <div class="field-row">
-        <div class="field">
-          <label>Company</label>
-          <input type="text" name="company" placeholder="Builder / developer name">
-        </div>
-        <div class="field">
-          <label>Your Role</label>
-          <select name="role">
-            <option value="" disabled selected>Select one</option>
-            <option value="Builder">Builder</option>
-            <option value="Developer">Developer</option>
-            <option value="Architect / Designer">Architect / Designer</option>
-            <option value="Contractor">Contractor</option>
-            <option value="Brand / Retail Owner">Brand / Retail Owner</option>
-            <option value="Other">Other</option>
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label>Project Location</label>
-        <input type="text" name="project_location" placeholder="City, province / state">
-      </div>
-      <div class="field-row">
-        <div class="field">
-          <label>Project Type</label>
-          <select name="project_type" required>
-            <option value="" disabled selected>Select one</option>
-            <option value="Show Home / Model Home">Show home / model home</option>
-            <option value="Model Suite">Model suite</option>
-            <option value="Multi-Unit Residential">Multi-unit residential</option>
-            <option value="Custom Home">Custom home</option>
-            <option value="Sales Centre">Sales centre</option>
-            <option value="Retail / Commercial">Retail / commercial</option>
-            <option value="Hospitality">Hospitality</option>
-            <option value="Other">Other</option>
-          </select>
-        </div>
-        <div class="field">
-          <label>Number of Units / Homes</label>
-          <select name="units">
-            <option value="" disabled selected>Select one</option>
-            <option value="1">1</option>
-            <option value="2-10">2–10</option>
-            <option value="11-50">11–50</option>
-            <option value="50+">50+</option>
-            <option value="Not applicable">Not applicable</option>
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label>Which stages do you need?</label>
-        <div class="checks">
-          <label><input type="checkbox" name="stages" value="Layout & space planning"> Layout &amp; space planning</label>
-          <label><input type="checkbox" name="stages" value="Concept & materials"> Concept &amp; materials</label>
-          <label><input type="checkbox" name="stages" value="3D model & renders"> 3D model &amp; renders</label>
-          <label><input type="checkbox" name="stages" value="Walkthrough film"> Walkthrough film</label>
-          <label><input type="checkbox" name="stages" value="Live design session"> Live design session</label>
-          <label><input type="checkbox" name="stages" value="Marketing content"> Marketing content</label>
-          <label><input type="checkbox" name="stages" value="Selections & BOQ"> Selections &amp; BOQ</label>
-          <label><input type="checkbox" name="stages" value="Construction & shop drawings"> Construction &amp; shop drawings</label>
-          <label><input type="checkbox" name="stages" value="Site coordination"> Site coordination</label>
-          <label><input type="checkbox" name="stages" value="Full A to Z"> The full A to Z</label>
-        </div>
-      </div>
-      <div class="field">
-        <label>Timeline</label>
-        <select name="timeline">
-          <option value="" disabled selected>Select one</option>
-          <option value="Immediate">Ready to start now</option>
-          <option value="1-3 Months">1–3 months</option>
-          <option value="3-6 Months">3–6 months</option>
-          <option value="6+ Months">6+ months</option>
-          <option value="Just exploring">Just exploring</option>
+        <label>What is your project? (optional)</label>
+        <select name="project_type">
+          <option value="" selected>Select one (optional)</option>
+          <option value="Kitchen">Kitchen</option>
+          <option value="Bathroom">Bathroom</option>
+          <option value="Basement">Basement</option>
+          <option value="Full home / renovation">Full home / renovation</option>
+          <option value="New build / custom home">New build / custom home</option>
+          <option value="Builder / developer project">Builder / developer project</option>
+          <option value="Commercial / retail / hospitality">Commercial / retail / hospitality</option>
+          <option value="Other">Other</option>
         </select>
       </div>
       <div class="field">
-        <label>Preferred Contact Method</label>
-        <select name="contact_method" required>
-          <option value="" disabled selected>Select one</option>
-          <option value="Phone Call">Phone Call</option>
-          <option value="Video Call">Video Call</option>
-          <option value="Email">Email</option>
-          <option value="In Person">In Person</option>
-        </select>
+        <label>Message (optional)</label>
+        <textarea name="message" placeholder="A few words about your space, your city and when you'd like to start."></textarea>
       </div>
-      <div class="field">
-        <label>Tell us about your project</label>
-        <textarea name="message" placeholder="Drawings available, number of rooms or units, deadlines, anything useful before the first call." required></textarea>
-      </div>
-      <button class="submit" type="submit">Request a Consultation</button>
+      <p style="font-size:12px; color:var(--taupe); line-height:1.6; margin:0 0 14px;">Only your name, phone and email are needed. Everything else is optional.</p>
+      <button class="submit" type="submit">Book My Free Consultation</button>
       <p id="formStatus" style="display:none; margin-top:16px; font-size:13px; color:var(--gold); letter-spacing:0.02em;"></p>
       <p style="font-size:11px; color:var(--taupe); line-height:1.6; margin-top:4px;">Your details are used only to respond to this enquiry and are never sold. See our <a href="privacy.html" style="color:var(--gold);">Privacy Policy</a>.</p>
     </form>
@@ -799,8 +729,7 @@
     form.addEventListener('submit', function(e){
       e.preventDefault();
       const data = new FormData(form);
-      const st = data.getAll('stages'); data.delete('stages'); data.append('stages', st.join(', '));
-      fetch('/', {
+            fetch('/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: new URLSearchParams(data).toString()
