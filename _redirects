@@ -1,5 +1,9 @@
 # Send clean URLs (e.g. /about) to the .html page so Google sees one version of each page
 # (the .html address is the canonical one in every page's <link rel="canonical">)
+/3d-rendering-london-ontario    /3d-rendering-london-ontario.html    301!
+/new-build-interior-design-london-ontario    /new-build-interior-design-london-ontario.html    301!
+/interior-designer-london-ontario    /interior-designer-london-ontario.html    301!
+/commercial-interior-design-london-ontario    /commercial-interior-design-london-ontario.html    301!
 /about    /about.html    301!
 /basement-design-london-ontario    /basement-design-london-ontario.html    301!
 /bathroom-design-london-ontario    /bathroom-design-london-ontario.html    301!
@@ -7,8 +11,10 @@
 /consultation    /consultation.html    301!
 /contact    /contact.html    301!
 /home-renovation-design-london-ontario    /home-renovation-design-london-ontario.html    301!
+/interior-design-kitchener-waterloo    /interior-design-kitchener-waterloo.html    301!
 /interior-design-london-ontario    /interior-design-london-ontario.html    301!
 /kitchen-design-gta    /kitchen-design-gta.html    301!
+/kitchen-design-london-ontario    /kitchen-design-london-ontario.html    301!
 /mahmoud-portfolio    /mahmoud-portfolio.html    301!
 /portfolio    /portfolio.html    301!
 /privacy    /privacy.html    301!
