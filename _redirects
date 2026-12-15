@@ -61,3 +61,5 @@
 
 # Broken /null requests go to the home page
 /null    /    301
+
+/mahmoud-portrait.png  /mahmoud-portrait.jpg  301

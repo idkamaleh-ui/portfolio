@@ -724,7 +724,7 @@
         // Video-first cover: shows its first frame as a static thumbnail,
         // then plays on hover — same interaction pattern as the image+preview cards.
         card.innerHTML = `
-          <video src="${cover.src}" poster="${posterOf(cover.src)}" muted loop playsinline preload="auto" style="width:100%;height:100%;object-fit:cover;filter:brightness(0.82) saturate(0.95);"></video>
+          <video src="${cover.src}" poster="${posterOf(cover.src)}" muted loop playsinline preload="none" style="width:100%;height:100%;object-fit:cover;filter:brightness(0.82) saturate(0.95);"></video>
           <div class="card-overlay">
             <span class="tag">${p.cat}</span>
             <h3>${p.title}</h3>
